@@ -1,0 +1,24 @@
+{
+  "name": "countries",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node projekt/server/index.js",
+    "dev": "concurrently \"npm start\" \"npm --prefix client run dev -- --host 127.0.0.1\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@as-integrations/express5": "^1.1.2",
+    "@apollo/server": "^5.5.0",
+    "cors": "^2.8.6",
+    "concurrently": "^9.2.1",
+    "express": "^5.2.1",
+    "graphql": "^16.13.2",
+    "graphql-tag": "^2.12.6"
+  }
+}

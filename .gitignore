@@ -1,0 +1,11 @@
+node_modules
+.env.local
+.env.*.local
+dist
+.dist
+client/dist
+projekt/node_modules
+.vite
+.DS_Store
+*.log
+npm-debug.log*
